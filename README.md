@@ -3,6 +3,8 @@
 
 ![Instale](https://github.com/user-attachments/assets/958eca8e-861b-4dd5-a1eb-fa2b3b47d689)
 
+> [!NOTE]
+> O tamanho e nome do arquivo podem variar conforme as versões da Tradução.
 
 ### 2. Descompacte o arquivo zip (Com `winrar`, `7zip`, ou outro).
 
