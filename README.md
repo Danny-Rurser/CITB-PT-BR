@@ -1,7 +1,7 @@
 # Como instalar?
 ### 1. Baixe o arquivo da tradução neste link: [Tradução 1.4 - MEGA](https://mega.nz/file/lRgTzAbA#21HrYbNp2wsjzwcSmPYVKNuLdNx8Tk1-osBZxINn9r4)
 
-(<img width="1743" height="542" alt="Captura de tela 2026-12-29 203508" src="https://github.com/user-attachments/assets/64329c22-7b71-4d2b-bf2b-64b221517ccb" />)
+<img width="1743" height="542" alt="Captura de tela 2026-12-29 203508" src="https://github.com/user-attachments/assets/64329c22-7b71-4d2b-bf2b-64b221517ccb" />
 > [!NOTE]
 > O tamanho e nome do arquivo podem variar conforme as versões da Tradução.
 
